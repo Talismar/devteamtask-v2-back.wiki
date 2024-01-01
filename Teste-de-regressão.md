@@ -1,14 +1,15 @@
 ## Descrição de alteração
 Alterei o modelo de status adicionando um novo atributo.
 
-### Relatório
+**`Relatório`**
+
 Foram identificados problemas nos testes que envolvem o novo atributo adicionado ao modelo de status.
 
-**Total de Testes:** 84
+**Total de Testes:** `84`
 
-**Testes Passados:** 36
+**Testes Passados:** `36`
 
-**Testes Falhados:** 48
+**Testes Falhados:** `48`
 
 **Porcentagem de Sucesso:**
 
