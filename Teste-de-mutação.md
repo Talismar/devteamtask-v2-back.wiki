@@ -1,3 +1,11 @@
 ### Escore de mutação dos casos de teste
 
-### TODO
+Apliquei o teste de mutação no microserviço de usuários
+
+### Relatória
+
+Total de mutações geradas: 53 mutações
+
+Total de testes que Falharam: 28 
+
+Total de testes que passaram: 25
