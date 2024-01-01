@@ -1,6 +1,6 @@
 ### Escore de mutação dos casos de teste
 
-Apliquei o teste de mutação no microserviço de usuários
+Apliquei o teste de mutação no microserviço de usuários. Usei o plugin do pytest - **pytest-mutagen**, para gerar mutações.
 
 ### Relatória
 
