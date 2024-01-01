@@ -1,8 +1,8 @@
-### Escore de mutação dos casos de teste
+## Escore de mutação dos casos de teste
 
 Apliquei o teste de mutação no microserviço de usuários. Usei o plugin do pytest - **pytest-mutagen**, para gerar mutações.
 
-### Relatória
+### Relatório
 
 Total de mutações geradas: 53 mutações
 
