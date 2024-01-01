@@ -2,10 +2,10 @@
 
 Apliquei o teste de mutação no microserviço de usuários. Usei o plugin do pytest - **pytest-mutagen**, para gerar mutações.
 
-### Relatório
+**`Relatório`**
 
-Total de mutações geradas: 53 mutações
+Total de mutações geradas: `53`
 
-Total de testes que Falharam: 28 
+Total de testes que Falharam: `28` 
 
-Total de testes que passaram: 25
+Total de testes que passaram: `25`
