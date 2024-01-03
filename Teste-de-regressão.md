@@ -3,7 +3,7 @@ Alterei o modelo de status adicionando um novo atributo.
 
 **`Relatório`**
 
-Foram identificados problemas nos testes que envolvem o novo atributo adicionado ao modelo de status.
+Foram identificados problemas nos testes que envolvem o novo atributo adicionado.
 
 **Total de Testes:** `84`
 
@@ -19,18 +19,23 @@ Porcentagem de Testes Falhados: 57.14%
 
 Detalhes dos Testes Falhados:
 
-**Ação Tomada:** Analisou-se o código relacionado ao novo atributo, identificou-se a causa das falhas e corrigiu-se os problemas. Os testes foram executados novamente com sucesso.
+**Ação Tomada:** Analises do código relacionado ao novo atributo, identifiquei a causa das falhas e corrigir os erros. Os testes foram executados novamente com sucesso.
 
 ## Descrição de alteração
-Alterei a classe de ProjectCreateUseCase. Espera receber 3 parametros mais somente 2 foi passado.
+Alterei o modelo de usuário adicinando um no atributo.
 
-1
+**`Relatório`**
 
-## Descrição de alteração
-Alterei o modelo de usuário adicinando um no atributo auth_provider
-2 
+Foram identificados problemas nos testes que envolvem o novo atributo adicionado.
 
-## Descrição de alteração
-Alterei a classe de TaskGetAllUseCase. Espera receber no metodo execute 2 parametros.
+**Total de Testes:** `84`
 
-1
+**Testes Passados:** `82`
+
+**Testes Falhados:** `2`
+
+**Porcentagem de Sucesso:**
+
+Porcentagem de Testes Passados: 97.62%
+
+Porcentagem de Testes Falhados: 2.38%
